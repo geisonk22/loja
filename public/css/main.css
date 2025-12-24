@@ -1,0 +1,22 @@
+h1 {
+  color: black;
+}
+
+h2 {
+  color: black;
+}
+
+div.bloco {
+  color: black;
+}
+
+.product-image {
+  max-height: 100px;
+  width: auto;
+}
+
+a {
+  color: rgb(27, 70, 211);
+}
+
+/*# sourceMappingURL=main.css.map */

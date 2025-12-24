@@ -1,0 +1,12 @@
+!logs
+logs/logs.log
+/src/generated/prisma
+
+/src/generated/prisma
+
+/src/generated/prisma
+
+.env
+node_modules
+build
+generated

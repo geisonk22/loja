@@ -1,0 +1,44 @@
+{
+  "name": "expressapp",
+  "version": "1.0.0",
+  "description": "aplicacao basica do express",
+  "main": "index.ts",
+  "scripts": {
+    "start": "nodemon --watch src --exec tsx src/index.ts --ext ts,js,json,handlebars",
+    "sass": "sass --watch public/scss/main.scss public/css/main.css",
+    "biuld": "tsc",
+    "start:prod": "node biuld/index.js",
+    "lint": "eslint src --fix"
+  },
+  "author": "Geison-Brando",
+  "license": "ISC",
+  "dependencies": {
+    "@prisma/adapter-mariadb": "^7.2.0",
+    "@prisma/client": "^7.2.0",
+    "envalid": "^8.1.1",
+    "express": "^5.1.0",
+    "express-fileupload": "^1.5.2",
+    "express-handlebars": "^8.0.3",
+    "joi": "^18.0.2",
+    "joi-translation-pt-br": "^0.0.10",
+    "lorem-ipsum": "^2.0.8",
+    "sass": "^1.94.2",
+    "uuid": "^13.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.39.1",
+    "@types/express": "^5.0.5",
+    "@types/express-fileupload": "^1.5.1",
+    "@types/node": "^24.10.4",
+    "@types/uuid": "^10.0.0",
+    "dotenv": "^17.2.3",
+    "eslint": "^9.39.1",
+    "globals": "^16.5.0",
+    "nodemon": "^3.1.11",
+    "prettier": "^3.6.2",
+    "prisma": "^7.2.0",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.47.0"
+  }
+}
